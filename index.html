@@ -1,0 +1,267 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Clara ❤️</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #fce8ec;
+            font-family: Georgia, serif;
+            color: #444;
+        }
+
+        /* Each page */
+        .page {
+            display: none;
+            min-height: 100vh;
+            padding: 30px 15px;
+        }
+
+        /* Show the first page */
+        .page.active {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* PAGE 1 */
+        .welcome {
+            text-align: center;
+        }
+
+        .welcome h1 {
+            color: #d85c78;
+            font-size: 42px;
+            margin-bottom: 40px;
+        }
+
+        .letter-button {
+            border: none;
+            background: white;
+            color: #d85c78;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-family: Georgia, serif;
+            font-size: 19px;
+            cursor: pointer;
+
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+            transition: 0.2s;
+        }
+
+        .letter-button:hover {
+            transform: scale(1.05);
+        }
+
+        /* LETTER PAGES */
+        .letter-container {
+            width: 100%;
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .heart {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .greeting {
+            font-size: 20px;
+            color: #d85c78;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .next-button {
+            display: block;
+            width: fit-content;
+            margin: 20px auto 0;
+
+            border: none;
+            background: #d85c78;
+            color: white;
+
+            padding: 12px 25px;
+            border-radius: 10px;
+
+            font-family: Georgia, serif;
+            font-size: 16px;
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        .next-button:hover {
+            opacity: 0.85;
+            transform: scale(1.03);
+        }
+
+        /* PAGE 3 */
+        .final-page {
+            text-align: center;
+        }
+
+        .final-page .heart {
+            font-size: 45px;
+        }
+
+        .final-page h1 {
+            color: #d85c78;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .final-page p {
+            text-align: left;
+        }
+
+        .ending {
+            font-size: 30px;
+            margin-top: 35px;
+        }
+
+        /* PHONE */
+        @media (max-width: 600px) {
+
+            .page {
+                padding: 20px 10px;
+            }
+
+            .welcome h1 {
+                font-size: 32px;
+            }
+
+            .letter-container {
+                padding: 25px 22px;
+            }
+
+            p {
+                font-size: 15px;
+                line-height: 1.6;
+            }
+
+            .greeting {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ==================== PAGE 1 ==================== -->
+
+    <section id="page1" class="page active">
+
+        <div class="welcome">
+
+            <h1>HAPPY BIRTHDAYY!!!</h1>
+
+            <button class="letter-button" onclick="showPage(2)">
+                💌 Open Letter
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== PAGE 2 ==================== -->
+
+    <section id="page2" class="page">
+
+        <div class="letter-container">
+
+            <div class="heart">💌</div>
+
+            <p class="greeting">
+                To Clara Bey,
+            </p>
+
+            <p>
+                My love, thanks to you every day I get to wake up knowing that I am loved by someone so beautiful and amazing. Thank you for bringing so much brightness and colours to my life. I want you to know that I really love you so much, and u mean a lot to me. The way u smile whenever I make a stupid face or tell you I love you, it bring me a sense of warmth and comfort that I have never felt before. You are like a rainbow in my eyes, so bright and beautiful even on days that I am down u never fail to cheer me up and put a smile on my face. Thanks to you my love, I get to experience life with someone I love with all my heart, and I am so blessed to be with you.
+            </p>
+
+            <p>
+                Many may say that our love is just a teenager stage of love, but I don’t believe it. How am I able to miss someone every second we are not together, how can I look at someone and just smile even though she isn’t doing anything, how can someone be the person I want to be with on my good and bad days, how can someone shine so bright in my eyes and how can I love someone this deeply. Whatever people may say about us, it don’t matter to me as the only people in our relationship is you and me, no one else gets to have a say in our relationship and comment on the things we do and the way we act. Whatever that comes along in life, I wish to be with you through all the cries and laughter, even on days when everything just seem so wrong and tiring, I hope to be there with you. I have never told u this but I am really thankful to you and Ryan, when my mama was sick I always asked to call as way of me calling for help and I was just so overwhelmed with everything that was going on. After she passed, I felt a sense of relief that I don’t have to watch her suffer anymore, but I am still sad that she gone and miss her all the time. But thanks to you my love, I get to have someone I can share my feelings and someone who will listen to me.
+            </p>
+
+            <p>
+                Thank you for being such a great person who is kind and thoughtful, a great friend who will be there when needed, a great daughter to a loving family, a great student who tries her best in studies, and a great girlfriend who will be there on the happiest and saddest days. Baby, no matter how life turns out I hope u always stay true to yourself, there no need to act a certain way just to fit in to groups or feel loved by friends, even during times when u feel sad about not having real friends I will always be here to listen and understand you. If someone were to ask me about you, i would tell them that you are indescribable, when we were friends u look very mature and confident with yourself, but as I got to know you and love you more, I found out that there a baby side in you that only I get to see, and I will always cherish it. You can be so mature yet so childish and cute, but that what I really love about you someone who is independent yet dependent. I used to tell myself that I want a independent partner who doesn't need so much attention but you are quite the opposite of that but for some reason, I really love the way you want my attention and my presence so don’t you ever think that you are annoying me or being too much because I love you for the way you are.
+            </p>
+
+            <button class="next-button" onclick="showPage(3)">
+                Continue ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== PAGE 3 ==================== -->
+
+    <section id="page3" class="page">
+
+        <div class="letter-container final-page">
+
+            <div class="heart">❤️</div>
+
+            <h1>Happy Birthday Clara Bey</h1>
+
+            <p>
+                Happy Birthday Clara Bey, and happy birthday to my sweetest baby. I hope to be by your side for every single birthday from now and I hope to be able to spoil u with gifts and love. May u always be happy and be surrounded by people who love u, may u always be healthy and may u always have that beautiful smile on ur face. Baby, Happy 18 birthday to you my love and I hope that I can forever love u and only u.
+            </p>
+
+            <div class="ending">
+                ❤️
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script>
+        function showPage(pageNumber) {
+
+            // Hide all pages
+            document.querySelectorAll(".page").forEach(function(page) {
+                page.classList.remove("active");
+            });
+
+            // Show selected page
+            document.getElementById("page" + pageNumber).classList.add("active");
+
+            // Start the page at the top
+            window.scrollTo(0, 0);
+        }
+    </script>
+
+</body>
+</html>
+```

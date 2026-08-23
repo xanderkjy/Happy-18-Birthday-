@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,7 +26,7 @@
             padding: 30px 15px;
         }
 
-        /* Show the first page */
+        /* Show active page */
         .page.active {
             display: flex;
             justify-content: center;
@@ -94,6 +93,7 @@
             margin-bottom: 30px;
         }
 
+        /* CONTINUE BUTTON */
         .next-button {
             display: block;
             width: fit-content;
@@ -115,6 +115,32 @@
 
         .next-button:hover {
             opacity: 0.85;
+            transform: scale(1.03);
+        }
+
+        /* BACK BUTTON */
+        .back-button {
+            display: block;
+            width: fit-content;
+            margin: 15px auto 0;
+
+            border: 1px solid #d85c78;
+            background: white;
+            color: #d85c78;
+
+            padding: 10px 20px;
+            border-radius: 10px;
+
+            font-family: Georgia, serif;
+            font-size: 15px;
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        .back-button:hover {
+            background: #d85c78;
+            color: white;
             transform: scale(1.03);
         }
 
@@ -216,6 +242,10 @@
                 Continue ❤️
             </button>
 
+            <button class="back-button" onclick="showPage(1)">
+                ← Back to Start
+            </button>
+
         </div>
 
     </section>
@@ -239,6 +269,10 @@
                 ❤️
             </div>
 
+            <button class="back-button" onclick="showPage(1)">
+                ← Back to Start
+            </button>
+
         </div>
 
     </section>
@@ -247,6 +281,7 @@
     <!-- ==================== JAVASCRIPT ==================== -->
 
     <script>
+
         function showPage(pageNumber) {
 
             // Hide all pages
@@ -260,8 +295,8 @@
             // Start the page at the top
             window.scrollTo(0, 0);
         }
+
     </script>
 
 </body>
 </html>
-```
